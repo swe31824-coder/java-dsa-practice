@@ -16,6 +16,7 @@
 | [0414-third-maximum-number](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0645-set-mismatch) |
+| [0713-subarray-product-less-than-k](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0713-subarray-product-less-than-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/swe31824-coder/java-dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
@@ -49,6 +50,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0713-subarray-product-less-than-k](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0713-subarray-product-less-than-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/swe31824-coder/java-dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
@@ -80,10 +82,12 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0713-subarray-product-less-than-k) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/swe31824-coder/java-dsa-practice/tree/master/0713-subarray-product-less-than-k) |
 ## Matrix
 |  |
 | ------- |
